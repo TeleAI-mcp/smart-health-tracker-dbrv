@@ -1,2 +1,3 @@
-# smart-health-tracker-dbrv
-Automated issue comment bot repository
+# Smart Health Tracker Dbrv
+
+Automated issue comment bot repository.
